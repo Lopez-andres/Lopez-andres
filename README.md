@@ -5,10 +5,9 @@
   <p>Building useful software. Learning in public.</p>
 
   <a href="https://www.linkedin.com/in/andres-lopez-b37b93217">
-    <img src="https://img.shields.io/badge/LinkedIn-LET'S_CONNECT-111318?style=for-the-badge&logo=linkedin&logoColor=FF1744" alt="Connect on LinkedIn" />
+    <img src="htthttps://img.shields.io/badge/LinkedIn-CONNECT-111318?style=for-the-badge&logo=linkedin&logoColor=FF1744lt="Connect on LinkedIn" />
   </a>
-  <a href="https://www.tiktok.com/@lopez_andres1">
-    <img src="https://img.shields.io/badge/TikTok-TECH_CONTENT-111318?style=for-the-badge&logo=tiktok&logoColor=FF1744" alt="Tech content on TikTok" />
+  <a href="httpshttps://www.tiktok.com/@dev_andres1 <img src="https://img.shields.io/badge/TikTok-TECH_CONTENT-111318?style=for-the-badge&logo=tiktok&logoColor=FF1744" alt="Tech content on TikTok" />
   </a>
 </div>
 
